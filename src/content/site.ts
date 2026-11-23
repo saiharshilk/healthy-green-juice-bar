@@ -332,7 +332,7 @@ export const site = {
   },
 
   footer: {
-    credit: "Website concept by [YOUR NAME]", // TODO your name
+    credit: "Website concept by Sai Konchada",
   },
 };
 
