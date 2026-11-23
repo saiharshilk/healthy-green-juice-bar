@@ -17,13 +17,14 @@ const description =
   "Fresh juices, smoothies, protein shakes and açaí bowls blended to order at 30 John St in the Financial District, NYC. 4.8★ on Google. Grab it and go.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
+  // Origin only: Next adds basePath to static metadata files itself.
+  metadataBase: new URL(new URL(site.url).origin),
   title,
   description,
-  alternates: { canonical: "/" },
+  alternates: { canonical: site.url },
   openGraph: {
     type: "website",
-    url: "/",
+    url: site.url,
     siteName: site.name,
     title,
     description,

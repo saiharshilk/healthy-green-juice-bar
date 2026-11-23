@@ -20,7 +20,7 @@ function JsonLd() {
     additionalType: "https://en.wikipedia.org/wiki/Juice_bar",
     name: site.name,
     url: site.url,
-    image: `${site.url}/opengraph-image`,
+    image: `${site.url}/opengraph-image.png`,
     telephone: site.phone.tel,
     priceRange: site.priceRange,
     paymentAccepted: site.paymentAccepted,

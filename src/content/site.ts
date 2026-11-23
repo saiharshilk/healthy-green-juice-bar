@@ -38,7 +38,7 @@ export const site = {
   shortName: "Healthy Green",
   tagline: "Blended fresh in the Financial District",
   /** Final production URL. Used for SEO / Open Graph. */
-  url: "https://healthygreenjuicebar.com", // TODO set real domain
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://healthygreenjuicebar.com", // TODO set real domain
 
   phone: { display: "(646) 438-9048", tel: "+16464389048" },
 

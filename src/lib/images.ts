@@ -13,7 +13,7 @@ export function getImageManifest(): ImageManifest {
   const out = {} as ImageManifest;
   for (const key of Object.keys(site.images) as ImageSlotKey[]) {
     const file = site.images[key].file;
-    out[key] = fs.existsSync(path.join(dir, file)) ? `/images/${file}` : null;
+    out[key] = fs.existsSync(path.join(dir, file)) ? `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/images/${file}` : null;
   }
   return out;
 }

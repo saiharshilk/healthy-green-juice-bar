@@ -63,6 +63,19 @@ To use a real photo, drop a JPG with the exact filename into `public/images/` an
 
 Use photos you own or have permission for (not Google Maps photos). Around 1600px on the long edge is plenty; `next/image` handles resizing and AVIF/WebP.
 
+## Live on GitHub Pages
+
+Every push to `main` rebuilds and publishes the site with `.github/workflows/pages.yml`:
+https://saiharshilk.github.io/healthy-green-juice-bar/
+
+The workflow sets `GITHUB_PAGES=true`, so Next builds a static export (`out/`) under the repo sub-path, with unoptimized images. Local dev and Vercel ignore that and build normally. To try the Pages build locally:
+
+```bash
+GITHUB_PAGES=true NEXT_PUBLIC_BASE_PATH=/healthy-green-juice-bar npm run build
+```
+
+The social share image is a static file, `src/app/opengraph-image.png`. Replace it to change the preview.
+
 ## Deploy to Vercel
 
 1. Push this repo to GitHub.
