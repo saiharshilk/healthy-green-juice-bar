@@ -332,7 +332,7 @@ export const site = {
   },
 
   footer: {
-    credit: "Website concept by Sai Konchada",
+    credit: "Website concept by Sai Konchada · Design sample, not the official website",
   },
 };
 
